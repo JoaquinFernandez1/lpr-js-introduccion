@@ -1,6 +1,6 @@
-//Nombre y Apellido:
-//Curso: 
-//Grupo:
+//Nombre y Apellido: Joaquin Fernandez
+//Curso: 6B
+//Grupo: 604
 //Taller de Programacion III
 //Departamento de Informatica - EESTn°1 - Raul Scalabrini Ortiz
 

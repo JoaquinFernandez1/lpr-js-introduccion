@@ -98,7 +98,7 @@ function menosQueNoventa(num) {
   // De lo contrario, devuelve "false"  // Tu código:
  
 
-
+return num<90;
 }
 
 function mayorQueCincuenta(num) {
@@ -107,14 +107,14 @@ function mayorQueCincuenta(num) {
   // Tu código:
  
   
-
+return num>50;
 }
 
 function obtenerResto(x, y) {
   // Obten el resto de la división de "x" entre "y"
   // Tu código:
  
-
+return x % y;
 }
 
 function esPar(num) {
@@ -123,7 +123,7 @@ function esPar(num) {
   // Tu código:
 
 
-
+if (num % 2 == 0) {return true;} else {return false;}
 }
 
 function esImpar(num) {
@@ -132,7 +132,7 @@ function esImpar(num) {
   // Tu código:
 
   
-
+if (num % 2 == 0) {return false;} else {return true;}
 }
 
 function elevarAlCuadrado(num) {
@@ -141,7 +141,16 @@ function elevarAlCuadrado(num) {
   // Tu código:
   
   
+return num * num;
+}
 
+function elevarAlCuadrado(num) {
+  // Devuelve el valor de "num" elevado al cuadrado
+  // ojo: No es raiz cuadrada!
+  // Tu código:
+  
+  
+return Math.pow(num,2);
 }
 
 function elevarAlCubo(num) {
@@ -149,7 +158,7 @@ function elevarAlCubo(num) {
   // Tu código:
   
   
-
+return Math.pow(num,3);
 }
 
 function elevar(num, exponent) {
@@ -157,7 +166,7 @@ function elevar(num, exponent) {
   // Tu código:
 
   
-
+return Math.pow(num, exponent);
 }
 
 function redondearNumero(num) {
@@ -165,7 +174,7 @@ function redondearNumero(num) {
   // Tu código:
   
   
-
+return Math.ceil(num);
 }
 
 function redondearHaciaArriba(num) {
@@ -173,7 +182,7 @@ function redondearHaciaArriba(num) {
   // Tu código:
 
   
-
+return Math.round(num);
 }
 
 function agregarSimboloExclamacion(str) {
@@ -183,7 +192,7 @@ function agregarSimboloExclamacion(str) {
  
   
 
-
+return (str + "!");
 }
 
 function combinarNombres(nombre, apellido) {
@@ -192,7 +201,7 @@ function combinarNombres(nombre, apellido) {
   // Tu código:
 
   
-
+return (nombre  + " "+ apellido);
 }
 
 function obtenerSaludo(nombre) {
@@ -204,7 +213,7 @@ function obtenerSaludo(nombre) {
  
   
 
-
+return ("Hola"  + " "+ nombre + "!")
 }
 
 function obtenerAreaRectangulo(alto, ancho) {
@@ -213,7 +222,7 @@ function obtenerAreaRectangulo(alto, ancho) {
 
 
 
-  
+return (alto * ancho);
 }
 
 

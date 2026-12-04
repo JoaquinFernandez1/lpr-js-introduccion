@@ -46,14 +46,14 @@ function suma(x, y) {
   // Suma "x" e "y" juntos y devuelve el valor
   // Tu código:
   
-
+return x + y;
 }
 
 function resta(x, y) {
   // Resta "x" de "y" y devuelve el valor
   // Tu código:
   
-
+return x - y;
 }
 
 function multiplica(x, y) {
@@ -61,7 +61,7 @@ function multiplica(x, y) {
   // Tu código:
   
 
-
+return x * y;
 }
 
 function divide(x, y) {
@@ -69,7 +69,7 @@ function divide(x, y) {
   // Tu código:
   
 
-
+return x % y;
 }
 
 function sonIguales(x, y) {
@@ -78,7 +78,7 @@ function sonIguales(x, y) {
   // Tu código: 
 
 
-
+return x == y;
 }
 
 
@@ -90,7 +90,7 @@ function tienenMismaLongitud(str1, str2) {
 
   
 
-
+return str1.length== str2.length;
 }
 
 function menosQueNoventa(num) {
